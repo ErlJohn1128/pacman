@@ -1,3 +1,3 @@
-## PONG
+## PACMAN
 
-Pong recreation using SFML. A warm-up project in learning game dev with SFML library.
+Pacman recreation using SFML. My second warm-up project in learning game dev and deepening my understanding of C++ with SFML library.
